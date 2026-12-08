@@ -1,0 +1,23 @@
+{
+  "name": "primary",
+  "version": "1.0.0",
+  "description": "Get paid for chatting.......",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/browndigital61-rgb/digitaltechtz.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/browndigital61-rgb/digitaltechtz/issues"
+  },
+  "homepage": "https://github.com/browndigital61-rgb/digitaltechtz#readme",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}
